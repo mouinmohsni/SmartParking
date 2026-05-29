@@ -1,0 +1,48 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:padding="20dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="Bienvenue 👋"
+            android:textSize="28sp"
+            android:textStyle="bold" android:layout_height="100dp" android:layout_width="250dp"/>
+
+        <TextView
+            android:text="Trouvez votre place rapidement"
+            android:textSize="16sp" android:layout_height="100dp" android:layout_width="250dp"/>
+
+        <!-- Card statistiques -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="120dp">
+
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <TextView
+                    android:text="25"
+                    android:textSize="40sp"
+                    android:textStyle="bold" android:layout_height="100dp" android:layout_width="250dp"/>
+
+                <TextView
+                    android:text="Places disponibles" android:layout_height="100dp" android:layout_width="250dp"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>
